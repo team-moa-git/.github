@@ -32,7 +32,7 @@ A shared service for authentication, synchronization, data integrity, and the AP
 
 ## Repositories
 
-The existing iOS and backend codebases currently live in private repositories. Repository organization and access may evolve as the team grows.
+Our active development repositories are private: `moa-ios` and `moa-backend` for the current product, and `moa-macos` and `moa-vision` for planned 2027 tracks. Access is granted to authorized contributors. The original personal repositories remain preserved as historical snapshots.
 
 ---
 
